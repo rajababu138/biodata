@@ -1,13 +1,65 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="UTF-8">
-    <title>Page Title</title>
+    <title>Personal Bio Data</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        .container{
+            width: 700px;
+            margin: 30px auto;
+            border: 2px solid black;
+            padding: 20px;
+            background-color: white;
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+        .photo-box{
+            width: 150px;
+            height: 180px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td{
+            padding: 8px;
+        }
+        .label{
+            width: 150px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
 
-    <h1>This is a Heading</h1>
-    <p>This is a paragraph.</p>
+<div class="container">
+    <h2>Personal Bio Data</h2>
+
+    <div class="photo-box">Photo</div>
+
+    <table>
+        <tr><td class="label">Name</td><td>: Prem Jhendi Magar</td></tr>
+        <tr><td class="label">Father's Name</td><td>: Nun Bahadur Jhendi Magar</td></tr>
+        <tr><td class="label">Mother's Name</td><td>: Gani Jhendi Magar</td></tr>
+        <tr><td class="label">Date of Birth</td><td>: 2065-04-22</td></tr>
+        <tr><td class="label">Gender</td><td>: Male</td></tr>
+        <tr><td class="label">Nationality</td><td>: Nepali</td></tr>
+        <tr><td class="label">Address</td><td>: Rampur-5, Palpa</td></tr>
+        <tr><td class="label">Email</td><td>: premmgr2064@gmail.com</td></tr>
+    </table>
+
+</div>
 
 </body>
 </html>
